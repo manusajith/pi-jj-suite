@@ -13,6 +13,14 @@
   ],
   "author": "Manu S Ajith <neo@codingarena.in>",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/manusajith/pi-jj-suite.git"
+  },
+  "homepage": "https://github.com/manusajith/pi-jj-suite#readme",
+  "bugs": {
+    "url": "https://github.com/manusajith/pi-jj-suite/issues"
+  },
   "engines": {
     "node": ">=20"
   },
