@@ -1,0 +1,47 @@
+{
+  "name": "pi-jj-suite",
+  "version": "0.1.0",
+  "description": "A meta-package that installs and activates the pi jj suite",
+  "type": "module",
+  "keywords": [
+    "pi-package",
+    "pi",
+    "jj",
+    "jujutsu",
+    "suite",
+    "workflow"
+  ],
+  "author": "Manu S Ajith <neo@codingarena.in>",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    ".": "./extensions/jj-suite/index.ts"
+  },
+  "files": [
+    "extensions",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "pack:dry-run": "npm pack --dry-run"
+  },
+  "pi": {
+    "extensions": [
+      "./extensions"
+    ]
+  },
+  "dependencies": {
+    "pi-jj-agents": "^0.1.0",
+    "pi-jj-dashboard": "^0.1.0",
+    "pi-jj-review": "^0.1.0",
+    "pi-jj-shared": "^0.1.0",
+    "pi-jj-workspaces": "^0.1.0"
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  }
+}
