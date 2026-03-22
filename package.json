@@ -21,11 +21,14 @@
   },
   "files": [
     "extensions",
+    "scripts",
     "README.md",
     "LICENSE"
   ],
   "scripts": {
-    "pack:dry-run": "npm pack --dry-run"
+    "check": "node ./scripts/check.mjs",
+    "pack:dry-run": "npm pack --dry-run",
+    "prepublishOnly": "npm run check && npm run pack:dry-run"
   },
   "pi": {
     "extensions": [
